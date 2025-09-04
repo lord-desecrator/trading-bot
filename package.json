@@ -6,7 +6,7 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "ts-node src/index.ts",
-    "backtest": "ts-node src/backtest/engine",
+    "backtest": "ts-node src/backtest/engine/index.ts",
     "live": "ts-node src/live/trading"
   },
   "repository": {
